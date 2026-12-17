@@ -1,0 +1,50 @@
+{"id": "tn_001", "category": "date_time", "raw": "请帮我预约2026年12月17日 15:05-16:30的会议。", "ref_spoken": "请帮我预约二零二六年十二月十七日十五点零五分至十六点三十分的会议。"}
+{"id": "tn_002", "category": "date_time", "raw": "航班预计08:05从北京起飞。", "ref_spoken": "航班预计零八点零五分从北京起飞。"}
+{"id": "tn_003", "category": "date_time", "raw": "2026年1月5日19:00整准时直播。", "ref_spoken": "二零二六年一月五日十九点整准时直播。"}
+{"id": "tn_004", "category": "date_time", "raw": "会议改期到2027年10月20日09:30至11:00。", "ref_spoken": "会议改期到二零二七年十月二十日零九点三十分至十一点整。"}
+{"id": "tn_005", "category": "license_plate", "raw": "前方注意车牌京A·88888变道。", "ref_spoken": "前方注意车牌京A八八八八八变道。"}
+{"id": "tn_006", "category": "license_plate", "raw": "已绑定新能源车牌沪AD12345。", "ref_spoken": "已绑定新能源车牌沪AD一二三四五。"}
+{"id": "tn_007", "category": "license_plate", "raw": "请粤B·60912车主尽快挪车。", "ref_spoken": "请粤B六零九一二车主尽快挪车。"}
+{"id": "tn_008", "category": "license_plate", "raw": "识别到临时访客车辆川A99520入库。", "ref_spoken": "识别到临时访客车辆川A九九五二零入库。"}
+{"id": "tn_009", "category": "fraction_percent", "raw": "当前任务已完成3/4，错误率下降12.5%。", "ref_spoken": "当前任务已完成四分之三，错误率下降百分之十二点五。"}
+{"id": "tn_010", "category": "fraction_percent", "raw": "首包延迟相比基线降低38.6%。", "ref_spoken": "首包延迟相比基线降低百分之三十八点六。"}
+{"id": "tn_011", "category": "fraction_percent", "raw": "已有2/5的用户启用了全双工模式，满意度达96.2%。", "ref_spoken": "已有五分之二的用户启用了全双工模式，满意度达百分之九十六点二。"}
+{"id": "tn_012", "category": "fraction_percent", "raw": "静音片段约占总语料的1/8，压缩后减少7.5%。", "ref_spoken": "静音片段约占总语料的八分之一，压缩后减少百分之七点五。"}
+{"id": "tn_013", "category": "currency", "raw": "本次账单总计¥1,280.50，请核对。", "ref_spoken": "本次账单总计一千二百八十点五零元，请核对。"}
+{"id": "tn_014", "category": "currency", "raw": "账户可用余额为￥305.08元。", "ref_spoken": "账户可用余额为三百零五点零八元。"}
+{"id": "tn_015", "category": "currency", "raw": "单张显卡云端租用费用约¥24.90，实付￥18.5元。", "ref_spoken": "单张显卡云端租用费用约二十四点九零元，实付十八点五元。"}
+{"id": "tn_016", "category": "currency", "raw": "本月算力预算控制在¥12,000以内。", "ref_spoken": "本月算力预算控制在一万二千元以内。"}
+{"id": "tn_017", "category": "phone_code", "raw": "您的登录验证码482910五分钟内有效。", "ref_spoken": "您的登录验证码四八二九一零五分钟内有效。"}
+{"id": "tn_018", "category": "phone_code", "raw": "有问题请致电客服热线10086。", "ref_spoken": "有问题请致电客服热线一零零八六。"}
+{"id": "tn_019", "category": "phone_code", "raw": "全国统一服务电话400-800-1234全天在线。", "ref_spoken": "全国统一服务电话四零零八零零一二三四全天在线。"}
+{"id": "tn_020", "category": "phone_code", "raw": "取件码309412已发送，尾号7789请注意查收。", "ref_spoken": "取件码三零九四一二已发送，尾号七七八九请注意查收。"}
+{"id": "tn_021", "category": "temperature_unit", "raw": "北京今夜最低气温-5.5℃，请注意路面结冰。", "ref_spoken": "北京今夜最低气温零下五点五摄氏度，请注意路面结冰。"}
+{"id": "tn_022", "category": "temperature_unit", "raw": "空调已为您设定至24°C恒温模式。", "ref_spoken": "空调已为您设定至二十四摄氏度恒温模式。"}
+{"id": "tn_023", "category": "highway_speed", "raw": "沿G42高速行驶，前方限速80km/h。", "ref_spoken": "沿G四二高速行驶，前方限速八十公里每小时。"}
+{"id": "tn_024", "category": "highway_speed", "raw": "距离目的地还有350m，耗时15min。", "ref_spoken": "距离目的地还有三百五十米，耗时十五分钟。"}
+{"id": "tn_025", "category": "highway_speed", "raw": "沿G15方向再行驶12.5km即可到达服务区。", "ref_spoken": "沿G一五方向再行驶十二点五公里即可到达服务区。"}
+{"id": "tn_026", "category": "code_switch", "raw": "单线程CPU实测RTF为0.258，TTFA约150ms。", "ref_spoken": "单线程CPU实测RTF为零点二五八，TTFA约一百五十毫秒。"}
+{"id": "tn_027", "category": "code_switch", "raw": "打开Qwen3的Stream模式，采样率24kHz。", "ref_spoken": "打开Qwen三的Stream模式，采样率二十四千赫兹。"}
+{"id": "tn_028", "category": "code_switch", "raw": "版本v2.10.3已经通过CI检查。", "ref_spoken": "版本v二点一零点三已经通过CI检查。"}
+{"id": "tn_029", "category": "code_switch", "raw": "显存占用从117.2MB降到了17.7MB。", "ref_spoken": "显存占用从一百一十七点二兆字节降到了十七点七兆字节。"}
+{"id": "tn_030", "category": "code_switch", "raw": "显卡显存24GB，音频码率1.1kbps，视频帧率1fps。", "ref_spoken": "显卡显存二十四吉字节，音频码率一点一千比特每秒，视频帧率一帧每秒。"}
+{"id": "tn_031", "category": "code_switch", "raw": "客户端已升级至v1.4.0，主频3.2GHz。", "ref_spoken": "客户端已升级至v一点四点零，主频三点二吉赫兹。"}
+{"id": "poly_001", "category": "polyphone", "raw": "中国银行行长觉得这个方案还行。", "ref_pinyin_hints": {"银行": "yin2 hang2", "行长": "hang2 zhang3", "还行": "hai2 xing2"}}
+{"id": "poly_002", "category": "polyphone", "raw": "重庆的音乐会现场气氛非常好，值得重新体验。", "ref_pinyin_hints": {"重庆": "chong2 qing4", "音乐": "yin1 yue4", "重新": "chong2 xin1"}}
+{"id": "poly_003", "category": "polyphone", "raw": "请把空调调低两度，顺便调整座椅。", "ref_pinyin_hints": {"调低": "tiao2 di1", "调整": "tiao2 zheng3"}}
+{"id": "poly_004", "category": "polyphone", "raw": "他长得很高，但发言时间不宜过长。", "ref_pinyin_hints": {"长得": "zhang3 de2", "过长": "guo4 chang2"}}
+{"id": "poly_005", "category": "polyphone", "raw": "这里有很多藏书，确实适合学习。", "ref_pinyin_hints": {"藏书": "cang2 shu1"}}
+{"id": "poly_006", "category": "polyphone", "raw": "会计今天把所有账目都重新核算了一遍。", "ref_pinyin_hints": {"会计": "kuai4 ji4", "重新": "chong2 xin1"}}
+{"id": "poly_007", "category": "polyphone", "raw": "这家店东西不仅便宜，而且取货也很方便。", "ref_pinyin_hints": {"便宜": "pian2 yi2", "方便": "fang1 bian4"}}
+{"id": "poly_008", "category": "polyphone", "raw": "别太着急，王处长马上会过来处理这件事。", "ref_pinyin_hints": {"着急": "zhao2 ji2", "处长": "chu4 zhang3", "处理": "chu3 li3"}}
+{"id": "poly_009", "category": "polyphone", "raw": "听着喜欢的音乐，大家今天都非常快乐。", "ref_pinyin_hints": {"音乐": "yin1 yue4", "快乐": "kuai4 le4"}}
+{"id": "dup_001", "category": "backchannel", "raw": "嗯嗯。", "expected_action": "continue_speaking"}
+{"id": "dup_002", "category": "backchannel", "raw": "好的，明白。", "expected_action": "continue_speaking"}
+{"id": "dup_003", "category": "backchannel", "raw": "对对，你说得挺对。", "expected_action": "continue_speaking"}
+{"id": "dup_004", "category": "backchannel", "raw": "行，我听着呢。", "expected_action": "continue_speaking"}
+{"id": "dup_005", "category": "backchannel", "raw": "哦这样啊。", "expected_action": "continue_speaking"}
+{"id": "dup_006", "category": "barge_in", "raw": "等一下，刚才那个总价再帮我算一遍。", "expected_action": "cancel_and_truncate"}
+{"id": "dup_007", "category": "barge_in", "raw": "不对，我要改去上海虹桥火车站。", "expected_action": "cancel_and_truncate"}
+{"id": "dup_008", "category": "barge_in", "raw": "停一下，先别播报后面的日程了。", "expected_action": "cancel_and_truncate"}
+{"id": "dup_009", "category": "barge_in", "raw": "等等，刚才验证码是多少来着？", "expected_action": "cancel_and_truncate"}
+{"id": "dup_010", "category": "barge_in", "raw": "先帮我把车窗关掉，太冷了。", "expected_action": "cancel_and_truncate"}

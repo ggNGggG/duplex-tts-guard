@@ -1,0 +1,9 @@
+# Core local testing & pipeline (runs on CPU / macOS out of the box)
+numpy>=1.24.0
+
+# Streaming VAD (MIT) + Cloud GPU Inference & Evaluation (install on GPU box)
+# torch>=2.3.0
+# torchaudio>=2.3.0
+# silero-vad>=5.1.2
+# funasr>=1.1.0
+# vllm>=0.6.0

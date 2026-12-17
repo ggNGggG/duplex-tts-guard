@@ -1,0 +1,24 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Model checkpoints & datasets (never commit large weights)
+pretrained_models/
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.wav
+*.flac
+*.mp3
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
